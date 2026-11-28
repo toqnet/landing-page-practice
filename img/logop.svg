@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Coffee">
+  <g fill="none" stroke="#6B5D4A" stroke-width="7"
+     stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Пар -->
+    <path d="M78 62 C 72 52, 84 46, 78 36"/>
+    <path d="M100 58 C 94 48, 106 42, 100 32"/>
+    <path d="M122 62 C 116 52, 128 46, 122 36"/>
+
+    <!-- Чашка -->
+    <path d="M56 90 L 62 142 Q 64 156, 78 156 L 122 156 Q 136 156, 138 142 L 144 90"/>
+
+    <!-- Ручка -->
+    <path d="M144 100 C 168 100, 168 134, 144 134"/>
+
+    <!-- Блюдце -->
+    <path d="M44 174 L 156 174"/>
+  </g>
+</svg>
