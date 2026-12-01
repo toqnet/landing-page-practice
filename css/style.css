@@ -4,11 +4,13 @@
 :root {
     --bg:               #14100C;
     --bg-gradient-end:  #1A140E;
+    --bg-alt:           #1a140e;
     --header-bg:        rgba(20, 16, 12, 0.85);
     --header-scrolled:  rgba(26, 20, 14, 0.75);
     --header-border:    #2F2820;
     --header-text:      #B5A48C;
     --header-text-dim:  #7A6B57;
+    --card:             #1e1812;
 
     --border:           #2F2820;
     --border-light:     #3A3128;
@@ -37,7 +39,7 @@ html
 
 body
 {
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family: "Lora", Georgia, serif;
     background-color: var(--bg); 
     color: var(--text);
     background-attachment: fixed;
@@ -180,6 +182,7 @@ main
 {
     display: inline;
     align-items: center;
+    width: 100%;
 }
 
 
@@ -302,9 +305,8 @@ main
 
 .space-border
 {
-    border: none;
     border-top: 1px solid var(--border-line);
-    width: 100%;
+    border-bottom: 1px solid var(--border-line);
 }
 
 .space-content
@@ -337,7 +339,7 @@ main
 
 .menu-tl
 {
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family: "Lora", Georgia, serif;
     font-size: clamp(32px, 4vw, 46px);
     line-height: 1.2;
     text-align: center;
@@ -409,6 +411,9 @@ main
     min-height: 72px;
     padding: 10px 0;
     border-bottom: 1px solid var(--border-line);
+    background-color: none;
+
+    transition: color .2s ease, transform .2s ease, backdrop-filter .2s ease;
 }
 
 
@@ -431,9 +436,132 @@ main
     line-height: 18px;
 }
 
+.promo
+{
+    background: var(--bg-alt);
+    padding: 63px 0 65px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.promo-container
+{
+    margin-inline: auto;
+    width: min(1400px, 100%-32px);
+    display: flex;   
+}
+
+.promo-h
+{
+    font-family: "Lora", Georgia, serif;
+    color: var(--accent);
+    font-size: 11px;
+    line-height: 16px;
+    text-transform: uppercase;
+}
+
+.promo-tl
+{
+    font-family: "Lora", Georgia, serif;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 37px;
+}
+
+.promo-grid
+{
+    margin-bottom: 37px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 28px;
+}
+
+.promo-card
+{
+    background: linear-gradient(0.7rad ,var(--card) 0%, var(--card) 40% , var(--border-light) 50%, var(--card) 60%, var(--card) 100%);
+    background-size: 150% auto;
+    background-position: right center;
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 180px;
+    padding: 24px 30px;
+
+    transition: background-position 0.4s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.promo-card:hover
+{
+    background-position:  left center;
+}
+
+main:has(#Coffe-pause:hover) #Kapuchino
+{
+    color: var(--accent);
+    transform: scale(1.1);
+    backdrop-filter: blur(12px);
+}
+
+main:has(#Coffe-pause:hover) #Kruasan
+{
+    color: var(--accent);
+    transform: scale(1.1);
+    backdrop-filter: blur(12px);
+}
+
+main:has(#Coffe-for-home:hover) #Zerno
+{
+    color: var(--accent);
+    transform: scale(1.1);
+    backdrop-filter: blur(12px);
+}
+
+.promo-card-tl
+{
+    margin-top: 10px;
+    font-family: "Lora", Georgia, serif;
+    font-size: 26px;
+    line-height: 34px;
+}
 
 
+.promo-card-text
+{
+    max-width: 440px;
+    margin-top: 12px;
+    color: var(--text-mute);
+    font-size: 13px;
+    line-height: 20px;
+}
 
+.promo-card-price
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.promo-card-price strong
+{
+    color: var(--accent);
+    font-family: "Lora", Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 45px;
+}
+
+.promo-card-price span
+{
+    color: var(--text-mute);
+    font-size: 12px;
+    line-height: 16px;
+}
 
 .content-z
 {

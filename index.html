@@ -15,7 +15,7 @@
         <span class="nav-bord">
             <a href="#home">Главная</a>
             <a href="#menu">Меню</a>
-            <a href="#stock">Акции</a>
+            <a href="#promo">Акции</a>
             <a href="#map">Карта</a> 
         </span>
 
@@ -34,8 +34,8 @@
             </div>
             <img class="home-img" src="img/home.png" alt="фото">
         </section>
-        <hr class="space-border">
-        <div class="space">
+
+        <div class="space space-border">
             <p class="space-content">
                 <img src="img/bean.svg" alt="bean">
                 Обжарка каждую неделю
@@ -43,7 +43,6 @@
             <p class="space-t1">В зёрнах или с помолом под ваш способ заваривания</p>
             <p class="space-t2">Вкус начинается со свежести</p>
         </div>
-        <hr class="space-border">
 
         <section id="menu" class="menu">
             <div class="menu-container">
@@ -62,8 +61,8 @@
                                 <span class="price-list-price">150 ₽</span>
                                 <span class="price-list-info">30 мл · насыщенный и плотный</span>
                             </li>
-                            <li>
-                                <span class="price-list-name">Капучино</span>
+                            <li id="Kapuchino">
+                                <span class="price-list-name" >Капучино</span>
                                 <span class="price-list-price">230 ₽</span>
                                 <span class="price-list-info">250 мл · эспрессо и молоко</span>
                             </li>
@@ -72,7 +71,7 @@
                                 <span class="price-list-price">270 ₽</span>
                                 <span class="price-list-info">350 мл · мягкий молочный вкус</span>
                             </li>
-                            <li>
+                            <li id="Zerno">
                                 <span class="price-list-name">Кофе в зёрнах</span>
                                 <span class="price-list-price">690 ₽</span>
                                 <span class="price-list-info">250 г · зерно или помол</span>
@@ -141,7 +140,7 @@
                             <img src="img/bakery.jpg" alt="категория 'Выпечка'">
                         </div>
                         <ul class="price-list">
-                            <li>
+                            <li id="Kruasan">
                                 <span class="price-list-name">Круассан</span>
                                 <span class="price-list-price">190 ₽</span>
                                 <span class="price-list-info">70 г · классический сливочный<</span>
@@ -166,7 +165,58 @@
                 </div>
             </div>
         </section>
-        <dev id="Stock" class="content-z"></dev>
+        <section id="promo" class="promo">
+            <div class="promo-conteiner">
+                <p class="promo-h">Акции кофейни</p>
+                <h2 class="promo-tl">Вместе — вкуснее</h2>
+                <div class="promo-grid">
+                    <article class="promo-card" id="Coffe-pause"">
+                        <div>
+                            <p class="promo-h">Кофейная пауза</p>
+                            <h3 class="promo-card-tl">Капучино + круассан</h3>
+                            <p class="promo-card-text">Капучино 250 мл и классический круассан 70 г в одном наборе.</p>
+                        </div>
+                        <p class="promo-card-price">
+                            <strong>350 ₽</strong>
+                            <span>вместо 420 ₽</span>
+                        </p>
+                    </article>
+                    <article class="promo-card" id="Coffe-for-home">
+                        <div>
+                            <p class="promo-h">Кофе для дома</p>
+                            <h3 class="promo-card-tl">Две пачки любимого кофе</h3>
+                            <p class="promo-card-text">Скидка при покупке двух пачек зернового кофе по 250 г. Помол на выбор.</p>
+                        </div>
+                        <p class="promo-card-price">
+                            <strong>−10%</strong>
+                            <span>на обе пачки</span>
+                        </p>
+                    </article>
+                </div>
+                <div class="promo-grid">
+                    <article class="promo-card">
+                        <div>
+                            <p class="promo-h">Подписка</p>
+                            <h3 class="promo-card-tl">Кофе в подписке</h3>
+                            <p class="promo-card-text">Регулярная доставка зерна или молотого кофе по выбранному графику.</p>
+                        </div>
+                        <p class="promo-card-price">
+                            <strong>1200 ₽</strong>
+                        </p>
+                    </article>
+                    <article class="promo-card">
+                        <div>
+                            <p class="promo-h">Подарок</p>
+                            <h3 class="promo-card-tl">Набор для подарка</h3>
+                            <p class="promo-card-text">Пачка кофе, десерт и открытка — готовый подарок для близкого человека.</p>
+                        </div>
+                        <p class="promo-card-price">
+                            <strong>1000 ₽</strong>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
         <dev id="Map" class="content-z"></dev>
         <dev class="content-z"></dev>
         <dev class="content-z"></dev>
