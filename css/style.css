@@ -1,0 +1,449 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+
+:root {
+    --bg:               #14100C;
+    --bg-gradient-end:  #1A140E;
+    --header-bg:        rgba(20, 16, 12, 0.85);
+    --header-scrolled:  rgba(26, 20, 14, 0.75);
+    --header-border:    #2F2820;
+    --header-text:      #B5A48C;
+    --header-text-dim:  #7A6B57;
+
+    --border:           #2F2820;
+    --border-light:     #3A3128;
+    --border-line:      #2f2820;
+
+    --text:             #efe3d0;
+    --text-dim:         #A88E6E;
+    --text-mute:        #6B5D4A;
+
+    --link:             #C68A4B;
+    --link-hover:       #E6B422;
+    --link-active:      #D19A5B;
+
+    --accent:           #C68A4B;
+    --accent-3:         #C65D3B;
+
+    --shadow-glow:      0 0 24px rgba(198, 138, 75, 0.2);
+}
+
+
+html
+{
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body
+{
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background-color: var(--bg); 
+    color: var(--text);
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a 
+{ 
+    color: var(--header-text-dim); 
+    text-decoration: none;
+}
+h1, h2, h3 { font-weight: 400; }
+
+
+header
+{
+    position: sticky;
+    top: 20px;
+    font-weight: 600;
+
+    width: min(1500px, 90%);
+    height: 80px;
+    z-index: 100;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 0 10px;
+
+    background-color: var(--header-bg);
+    backdrop-filter: blur(12px);
+    border-top:    1px solid var(--header-border);
+    border-left:   1px solid var(--header-border);
+    border-right:  1px solid var(--header-border);
+    border-bottom: 1px solid var(--header-border);
+    border-radius: 5px 5px 10px 10px;
+
+    transition:
+        width               0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        height              0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        border-top-width    0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        border-left-width   0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        border-right-width  0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        border-radius       0.45s cubic-bezier(0.4, 0, 0.2, 1),
+        background-color    0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+header.scrolled
+{
+    top: 0;
+    background-color: var(--header-scrolled);
+    padding: 0px 5px;
+    width: min(1600px, 100%);
+    margin:  0;
+    height:  70px;
+    border-top-width:   0;
+    border-left-width:  0;
+    border-right-width: 0;
+    border-radius:  0 0 10px 10px;
+}
+
+header h1 .grad
+{
+    background: linear-gradient(120deg, var(--header-text), var(--header-text-dim), var(--header-text));
+    background-size: 150% auto;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    text-align: center;
+    pointer-events: none;
+    font-weight: 600;
+
+    transition: background-position 0.4s cubic-bezier(0.2, 0, 0, 1);
+}
+
+header h1:hover .grad
+{
+    background-position: right center;
+}
+
+
+
+header .logo
+{
+    position: relative;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    margin: 0 8px;
+}
+
+header .nav-bord
+{
+    display: flex;  
+    flex-direction: row;
+    justify-self: end;
+    align-items: center;
+    height: 25px;
+    width: fit-content;
+    margin-right: 30px;
+    gap: 10px;
+}
+
+header .nav-bord a
+{
+    position: relative;
+    text-decoration: none;
+    text-shadow: 0 0 10px rgba(216, 216, 216, 0.3);
+    font-size: 13px;
+    padding: 0 5px;
+    transition: 
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+header .nav-bord a::after
+{
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -6px;
+    height: 6px;
+}
+
+header .nav-bord a:hover
+{
+    color: var(--link-active);
+    transform: translateY(-3px) scale(1.15);
+}
+
+header .nav-bord a.is-active
+{
+    color: var(--link-active);
+}
+
+main
+{
+    display: inline;
+    align-items: center;
+}
+
+
+.home
+{
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 48px;
+    width: min(1400px, calc(100% - 64px));
+    padding: 72px 0;
+    margin-inline: auto;
+}
+
+.home h1
+{
+    max-width: 800px;
+    margin-top: 30px;
+    font-family: "Lora", Georgia, serif;
+    font-size: clamp(36px, 4.25vw, 68px);
+    line-height: 1.11;
+}
+
+.home-t
+{
+    max-width: 540px;
+    margin-top: 24px;
+    font-size: 18px;
+    color: var(--header-text);
+    line-height: 30px;
+}
+
+.home-lt
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--accent);
+    font-size: 11px;
+    text-transform: uppercase;  
+    line-height: 16px;
+}
+
+.home-lt::before
+{
+    content: "";
+    background-color: var(--accent);
+    width: 24px;
+    height: 1px;
+}
+
+.home-action
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.button-zakaz
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 54px;
+    gap: 18px;
+    padding: 0 28px;
+    font-size: 15px;
+    background-color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    color: var(--bg);
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.button-menu
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 54px;
+    padding: 0 28px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+    color: var(--text);
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.home-litle
+{
+    display: flex;
+    align-items: center;
+    color: var(--text-mute);
+    font-size: 12px;
+    text-transform: uppercase;  
+    margin-top: 28px;
+}
+
+.home-img
+{
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 6 / 5;
+    border-radius: 12px;
+}
+
+.space
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    width: min(1400px, calc(100% - 32px));
+    min-height: 76px;
+    font-size: 14px;
+    margin-inline: auto;
+}
+
+.space-border
+{
+    border: none;
+    border-top: 1px solid var(--border-line);
+    width: 100%;
+}
+
+.space-content
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.space-t1
+{
+    color: var(--text-dim);
+}
+
+.space-t2
+{
+    color: var(--accent);
+}
+
+.menu
+{
+    padding: 86px 0 78px;
+}
+
+.menu-container
+{
+    width: min(1400px, calc(100% - 32px));
+    margin-inline: auto;
+}
+
+.menu-tl
+{
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    text-align: center;
+}
+
+.menu-stl
+{
+    margin-top: 17px;
+    color: var(--text-mute);
+    font-size: 16px;
+    line-height: 26px;
+    text-align: center;
+}
+
+.menu-grid
+{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 48px;
+}
+
+.category-photo
+{
+    position: relative;
+    padding: 17px 8px 8px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.category-photo img
+{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 311 / 260;
+    border-radius:  4px;
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1) 
+}
+
+.category-photo:hover img
+{
+    transform: scale(1.1) translateY(+10px);
+}
+
+
+.category-name
+{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 0 15px;
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 600px;
+    color: var(--accent);
+    font-size: 12px;
+    line-height: 21px;
+} 
+
+.price-list { margin-top: 24px; }
+
+.price-list li
+{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-content: center;
+    gap: 2px 12px;
+    min-height: 72px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-line);
+}
+
+
+
+.price-list-name, .price-list-price
+{
+    font-size: 15px;
+    line-height: 22px;
+}
+
+.price-list-price
+{
+    color: var(--accent);
+}
+
+.price-list-info
+{
+    color: var(--text-dim);
+    font-size: 12px;
+    line-height: 18px;
+}
+
+
+
+
+
+.content-z
+{
+    padding: 50px;
+    color: var(--text);
+    margin: 10px 0 0 0 ;
+    min-height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}

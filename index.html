@@ -3,9 +3,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Prosto Site</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+    <header>
+        <img class="logo" src="img/logo.svg" alt="logo" width="40" height="40">
+
+        <h1> <span class="grad">Онлайн кофейня</span> </h1>
+
+        <span class="nav-bord">
+            <a href="#home">Главная</a>
+            <a href="#menu">Меню</a>
+            <a href="#stock">Акции</a>
+            <a href="#map">Карта</a> 
+        </span>
+
+    </header>
+    <main>
+        <section class="home" id="home">
+            <div>
+                <p class="home-lt"">Свежая обжарка. Ваш ритуал.</p>
+                <h1>Ваш идеальный кофе начинается здесь </h1>
+                <p class="home-t">Обжариваем зёрна каждую неделю. Доставим зерно или молотый кофе прямо к вашей двери.</p>
+                <div class="home-action">
+                    <a class="button-zakaz" href="#zakaz">Заказать кофе <img src="img/arrow.svg" alt="arrow"></a>
+                    <a class="button-menu" href="#menu">Посмотреть меню</a>
+                </div>
+                <p class="home-litle">Кофе, десерты и немного времени для себя.</p>
+            </div>
+            <img class="home-img" src="img/home.png" alt="фото">
+        </section>
+        <hr class="space-border">
+        <div class="space">
+            <p class="space-content">
+                <img src="img/bean.svg" alt="bean">
+                Обжарка каждую неделю
+            </p>
+            <p class="space-t1">В зёрнах или с помолом под ваш способ заваривания</p>
+            <p class="space-t2">Вкус начинается со свежести</p>
+        </div>
+        <hr class="space-border">
+
+        <section id="menu" class="menu">
+            <div class="menu-container">
+                <h2 class="menu-tl">Меню</h2>
+                <p class="menu-stl">Любимый кофе, нежные десерты и свежая выпечка.<br> Всё для вашей маленькой паузы — в одном месте.</p>
+
+                <div class="menu-grid">
+                    <article> 
+                        <div class="category-photo">
+                            <h3 class="category-name">Кофе</h3>
+                            <img src="img/coffee.jpg" alt="категория 'Кофе'">
+                        </div>
+                        <ul class="price-list">
+                            <li>
+                                <span class="price-list-name">Эспрессо</span>
+                                <span class="price-list-price">150 ₽</span>
+                                <span class="price-list-info">30 мл · насыщенный и плотный</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Капучино</span>
+                                <span class="price-list-price">230 ₽</span>
+                                <span class="price-list-info">250 мл · эспрессо и молоко</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Латте</span>
+                                <span class="price-list-price">270 ₽</span>
+                                <span class="price-list-info">350 мл · мягкий молочный вкус</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Кофе в зёрнах</span>
+                                <span class="price-list-price">690 ₽</span>
+                                <span class="price-list-info">250 г · зерно или помол</span>
+                            </li>
+                        </ul>
+                    </article>
+                    <article> 
+                        <div class="category-photo">
+                            <h3 class="category-name">Дисерты</h3>
+                            <img src="img/desserts.jpg" alt="категория 'Диссерты'">
+                        </div>
+                        <ul class="price-list">
+                            <li>
+                                <span class="price-list-name">Чизкейк<</span>
+                                <span class="price-list-price">290 ₽</span>
+                                <span class="price-list-info">120 г · классический сливочный</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Тирамису</span>
+                                <span class="price-list-price">320 ₽</span>
+                                <span class="price-list-info">130 г · кофе и маскарпоне</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Ягодный мусс</span>
+                                <span class="price-list-price">280 ₽</span>
+                                <span class="price-list-info">100 г · с ягодным пюре</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Брауни</span>
+                                <span class="price-list-price">240 ₽</span>
+                                <span class="price-list-info">90 г · тёмный шоколад</span>
+                            </li>
+                        </ul>
+                    </article>
+                    <article> 
+                        <div class="category-photo">
+                            <h3 class="category-name">Молочные коктейли</h3>
+                            <img src="img/cocktails.jpg" alt="категория 'Молочные коктейли'">
+                        </div>
+                        <ul class="price-list">
+                            <li>
+                                <span class="price-list-name">Ванильный</span>
+                                <span class="price-list-price">290 ₽</span>
+                                <span class="price-list-info">350 мл · молоко и мороженое</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Клубничный</span>
+                                <span class="price-list-price">310 ₽</span>
+                                <span class="price-list-info">350 мл · с клубничным пюре</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Шоколадный</span>
+                                <span class="price-list-price">310 ₽</span>
+                                <span class="price-list-info">350 мл · с шоколадным соусом</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Банановый</span>
+                                <span class="price-list-price">310 ₽</span>
+                                <span class="price-list-info">350 мл · с мякотью банана</span>
+                            </li>
+                        </ul>
+                    </article>
+                    <article> 
+                        <div class="category-photo">
+                            <h3 class="category-name">Выпечка</h3>
+                            <img src="img/bakery.jpg" alt="категория 'Выпечка'">
+                        </div>
+                        <ul class="price-list">
+                            <li>
+                                <span class="price-list-name">Круассан</span>
+                                <span class="price-list-price">190 ₽</span>
+                                <span class="price-list-info">70 г · классический сливочный<</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Миндальный круассан</span>
+                                <span class="price-list-price">260 ₽</span>
+                                <span class="price-list-info">100 г · с миндальным кремом</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Булочка с корицей</span>
+                                <span class="price-list-price">220 ₽</span>
+                                <span class="price-list-info">110 г · с нежной глазурью</span>
+                            </li>
+                            <li>
+                                <span class="price-list-name">Шоколадное печенье</span>
+                                <span class="price-list-price">140 ₽</span>
+                                <span class="price-list-info">60 г · с кусочками шоколада</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <dev id="Stock" class="content-z"></dev>
+        <dev id="Map" class="content-z"></dev>
+        <dev class="content-z"></dev>
+        <dev class="content-z"></dev>
+    </main>
+    <script src="js/script.js"></script>
 </body>
 </html>
