@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap');
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 
@@ -25,6 +27,7 @@
     --link-active:      #D19A5B;
 
     --accent:           #C68A4B;
+    --accent-act:       #Df9f5f;
     --accent-3:         #C65D3B;
 
     --shadow-glow:      0 0 24px rgba(198, 138, 75, 0.2);
@@ -61,6 +64,7 @@ header
     position: sticky;
     top: 20px;
     font-weight: 600;
+    font-size: 24px;
 
     width: min(1500px, 90%);
     height: 80px;
@@ -113,6 +117,7 @@ header h1 .grad
     text-align: center;
     pointer-events: none;
     font-weight: 600;
+    font-family: 'Balsamiq Sans', cursive;
 
     transition: background-position 0.4s cubic-bezier(0.2, 0, 0, 1);
 }
@@ -258,6 +263,12 @@ main
     transition: background-color 0.2s, border-color 0.2s;
 }
 
+.button-zakaz:hover
+{
+    background-color: var(--accent-act);
+    border-color: var(--accent-act);
+}
+
 .button-menu
 {
     display: inline-flex;
@@ -269,7 +280,12 @@ main
     border-radius: 6px;
     font-size: 15px;
     color: var(--text);
-    transition: background-color 0.2s, border-color 0.2s;
+    transition: border-color 0.2s;
+}
+
+.button-menu:hover
+{
+    border-color: var(--accent) ;
 }
 
 .home-litle
@@ -301,6 +317,7 @@ main
     min-height: 76px;
     font-size: 14px;
     margin-inline: auto;
+    padding: 0 52px;
 }
 
 .space-border
@@ -428,6 +445,39 @@ main
 {
     color: var(--accent);
 }
+
+.price-list-promo
+{
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 5px;
+}
+.price-list-promo .promo-present
+{
+    color: var(--accent);
+}
+
+.price-list-promo .promo-past
+{
+    position: relative;
+    color: var(--text-mute);
+    font-size: 14px;
+}
+
+.price-list-promo .promo-past::before
+{
+    content: "";
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    top: 35%;
+    width: 100%;
+    height: 1px;
+    background-color: var(--accent);
+    transform: translateY(-50%) rotate(10deg);
+    transform-origin: left center;
+}   
 
 .price-list-info
 {
