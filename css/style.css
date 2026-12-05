@@ -475,7 +475,7 @@ main
     width: 100%;
     height: 1px;
     background-color: var(--accent);
-    transform: translateY(-50%) rotate(10deg);
+    transform: rotate(10deg);
     transform-origin: left center;
 }   
 
@@ -545,10 +545,10 @@ main
     transition: background-position 0.4s cubic-bezier(0.2, 0, 0, 1);
 }
 
-.promo-card:hover
+/* .promo-card:hover
 {
     background-position:  left center;
-}
+} */
 
 main:has(#Coffe-pause:hover) #Kapuchino
 {
@@ -612,6 +612,162 @@ main:has(#Coffe-for-home:hover) #Zerno
     font-size: 12px;
     line-height: 16px;
 }
+
+.contacts
+{
+    padding: 63px 0 65px;
+    width: 100%;
+    min-height: 720px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+
+.contacts-conteiner
+{
+    margin-inline: auto;
+    width: min(1350px, calc( 100% - 32px ));;
+    /* background-color: var(--accent); */
+}
+
+.contacts-tl
+{
+    margin-top: 10px;
+    font-family: "Lora", Georgia, serif;
+    font-size: 46px;
+    line-height: 1.2;
+}
+
+.contacts-stl
+{
+    margin-left: 2px;
+    margin-top: 16px;
+    margin-bottom: 67px;
+    color: var(--text-mute);
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.contacts-grid
+{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px 28px;
+    margin-top: 22px;
+    align-items: start;
+}
+
+.contact
+{
+    background: var(--card);
+    border: 1px solid var(--border);
+    background-size: auto 150%;
+    background-position: center top;
+    border-radius: 12px;
+    padding: 23px 20px 23px;
+    min-height: 100px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    transition: min-height 0.4s ease, padding 0.4s ease;
+}
+
+.contact h3
+{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.contact p
+{
+    margin-top: 6px;
+    color: var(--text-mute);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.contact-info
+{
+    display: grid;
+    grid-template-rows: 0fr; 
+    opacity: 0;
+    transition: opacity 1s ease,  grid-template-rows 0.4s ease;
+}
+
+.contact-info > div
+{
+    overflow: hidden;
+}
+
+.contact-info > div p
+{
+    margin-top: 20px;
+    font-size: 16px;
+    color: var(--text);
+}
+
+.contact-info > div a
+{
+    margin-left: 1.2em;
+    font-size: 18px;
+    color: var(--link);
+}
+
+.contact-info > div a:hover
+{
+    color: var(--link-active);
+}
+
+.cross-out
+{
+    display: flex;
+    gap: 10px;
+    align-items: end;    
+}
+
+.cross-out span
+{
+    position: relative;
+    color: var(--text-dim);
+    font-size: 16px;
+}
+
+.cross-out span::before
+{
+    content: "";
+    position: absolute;
+    z-index: 1;
+    left: -5%;
+    top: 13%;
+    width: 110%;
+    height: 2px;
+    background-color: var(--accent);
+    transform: rotate(11deg);
+    transform-origin: left center;
+}
+
+
+
+
+
+.phone:hover > .contact-info
+{
+    opacity: 1;
+    grid-template-rows: 1fr; 
+}
+
+.email:hover > .contact-info
+{
+    opacity: 1;
+    grid-template-rows: 1fr; 
+}
+
+.max:hover > .contact-info
+{
+    opacity: 1;
+    grid-template-rows: 1fr; 
+}
+
 
 .content-z
 {
