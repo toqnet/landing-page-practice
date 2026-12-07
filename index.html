@@ -12,12 +12,12 @@
 
         <h1> <span class="grad">Онлайн кофейня</span> </h1>
 
-        <span class="nav-bord">
+        <nav class="nav-bord">
             <a href="#home">Главная</a>
             <a href="#menu">Меню</a>
             <a href="#promo">Акции</a>
             <a href="#contacts">Контакты</a>
-        </span>
+        </nav>
 
     </header>
     <main>
@@ -50,7 +50,7 @@
                 <p class="menu-stl">Любимый кофе, нежные десерты и свежая выпечка.<br> Всё для вашей маленькой паузы — в одном месте.</p>
 
                 <div class="menu-grid">
-                    <article> 
+                    <article class="coffee"> 
                         <div class="category-photo">
                             <h3 class="category-name">Кофе</h3>
                             <img src="img/coffee.jpg" alt="категория 'Кофе'">
@@ -84,7 +84,7 @@
                             </li>
                         </ul>
                     </article>
-                    <article> 
+                    <article class="desserts"> 
                         <div class="category-photo">
                             <h3 class="category-name">Дисерты</h3>
                             <img src="img/desserts.jpg" alt="категория 'Диссерты'">
@@ -115,7 +115,7 @@
                             </li>
                         </ul>
                     </article>
-                    <article> 
+                    <article class="cocktails"> 
                         <div class="category-photo">
                             <h3 class="category-name">Молочные коктейли</h3>
                             <img src="img/cocktails.jpg" alt="категория 'Молочные коктейли'">
@@ -143,7 +143,7 @@
                             </li>
                         </ul>
                     </article>
-                    <article> 
+                    <article class="bakery"> 
                         <div class="category-photo">
                             <h3 class="category-name">Выпечка</h3>
                             <img src="img/bakery.jpg" alt="категория 'Выпечка'">
@@ -202,6 +202,36 @@
                         </p>
                     </article>
                 </div>
+                <div class="promo-grid unic">
+                    <article class="promo-card unic" id="Coffe-pause"">
+                        <div>
+                            <p class="promo-h">Скидка за вежливость</p>
+                            <h3 class="promo-card-tl" style="color: var(--accent)">Будьте вежливы и получите скидку</h3>
+                        </div>
+                        <div>
+                            <table>
+                                <tbody>
+                                    <tr>
+                                        <td>Спасибо</td>
+                                        <td>1%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Хорошего дня</td>
+                                        <td>2%</td>
+                                    </td>
+                                    <tr>
+                                        <td>Вы делаете прекрасный кофе</td>
+                                        <td>4%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Госпожа бариста, я вам искренне благодарен</td>
+                                        <td>8%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+                </div>
                 <div class="promo-grid">
                     <article class="promo-card">
                         <div>
@@ -216,7 +246,7 @@
                     <article class="promo-card">
                         <div>
                             <p class="promo-h">Подарок</p>
-                            <h3 class="promo-card-tl">Кофе по богатому</h3>
+                            <h3 class="promo-card-tl">Кофе по-богатому</h3>
                             <p class="promo-card-text">Официантка альтушка плюнет вам в кофе.</p>
                         </div>
                         <p class="promo-card-price">
@@ -263,6 +293,7 @@
                                 <p>Телефон еcли хочешь работать у нас : </p>
                                 <a href="tel:+7??????????">8 ??? ??? ?? ??</a>
                             </div>
+                            <span></span>
                         </div>
                     </article>
                     <article class="contact email">
@@ -276,6 +307,7 @@
                                 <p>Почта для приема резюме : </p>
                                 <a href="mailto:info@example.com">net_pochta@example.com</a>
                             </div>
+                            <span></span>
                         </div>
                     </article>
                     <article class="contact max">
@@ -290,17 +322,144 @@
                                 <p>Чат в Махе : </p>
                                 <a href="@Toge">@Nechego</a>
                                 <p>Бот для заказа в Махе : </p>
-                                <a href="@??">@Net</a>
+                                <a href="@Net">@Net</a>
                             </div>
+                            <span></span>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
-        <dev id="Map" class="content-z"></dev>
-        <dev class="content-z"></dev>
-        <dev class="content-z"></dev>
+        <section class="work" id="work">
+            <div class="work-container">
+                <p class="work-h">Работайте с удовольствием</p>
+                <h2 class="work-tl">Здесь удобно работать</h2>
+                <p class="work-stl">Берите ноутбук, заказывайте кофе — всё остальное мы уже продумали.</p>
+
+                <div class="work-grid">
+                    <div class="work-cards">
+                        <article class="work-card">
+                            <span class="work-icon">
+                                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <g stroke="currentColor"
+                                        stroke-width="5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M37 9H12C7 9 3 13 3 18V87C3 92 7 96 12 96H44"/>
+                                        <path d="M37 20L14 40H36L14 58"/>
+                                        <circle cx="23" cy="73" r="5"/>
+                                        <path d="M58 2H84C90 2 96 14 96 23C96 31 91 40 85 40H57C51 40 47 31 47 23C47 14 52 2 58 2Z"/>
+                                        <path d="M63 17V21M81 17V21"/>
+                                        <path d="M65 42V64M84 42V64"/>
+                                        <path d="M49 64H98V76C98 87 90 94 78 94H68C56 94 49 87 49 76V64Z"/>
+                                        <path d="M73 94V99"/> 
+                                    </g>
+                                </svg>
+                            </span>
+                            <h3>Розетка у каждого стола</h3>
+                            <p>Заряд ноутбука и телефона не закончится раньше вдохновения.</p>
+                        </article>
+
+                        <article class="work-card">
+                            <span class="work-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M2 9a15 15 0 0 1 20 0"/>
+                                    <path d="M5.5 12.5a10 10 0 0 1 13 0"/>
+                                    <path d="M9 16a5 5 0 0 1 6 0"/>
+                                    <circle cx="12" cy="19.5" r="1" fill="currentColor"/>
+                                </svg>
+                            </span>
+                            <h3>Быстрый Wi-Fi</h3>
+                            <p>Созвоны, облака и тяжёлые файлы — без зависаний. Дедлайны больше не страшны.</p>
+                        </article>
+
+                        <article class="work-card">
+                            <span class="work-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="5" y="5" width="14" height="10" rx="1.5"/>
+                                    <path d="M2 19h20"/>
+                                </svg>
+                            </span>
+                            <h3>Просторные столы</h3>
+                            <p>Места хватит и ноутбуку, и блокноту, и круассану. Локти можно не прижимать.</p>
+                        </article>
+
+                        <article class="work-card">
+                            <span class="work-icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9z"/>
+                                    <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+                                    <path d="M9 3v2M13 3v2"/>
+                                </svg>
+                            </span>
+                            <h3>Спокойная атмосфера</h3>
+                            <p>Делалай это тихо, не спеша, не дыша, ни шиша. Четыре карандаша, не пержа, не жужжа, не гроша, не тужа, лёжа, дрожа, черемша.</p>
+                        </article>
+                    </div>
+                    <span class="wifi">
+                        <p class="wifi-h">Wi-Fi для гостей</p>
+        
+                        <div class="wifi-hang">
+                            <svg class="wifi-string" viewBox="0 0 144 48" aria-hidden="true">
+                                <path d="M72 6 L4 48 M72 6 L140 48"/>
+                                <circle class="nail" cx="72" cy="6" r="4"/>
+                            </svg>
+        
+                            <div class="wifi-frame" tabindex="0">
+                                <div class="wifi-plate">
+                                    <svg class="wifi-sign" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M2 9a15 15 0 0 1 20 0"/>
+                                        <path d="M5.5 12.5a10 10 0 0 1 13 0"/>
+                                        <path d="M9 16a5 5 0 0 1 6 0"/>
+                                        <circle cx="12" cy="19.5" r="1.2"/>
+                                    </svg>
+                                    <div class="wifi-swap">
+                                        <span class="wifi-pass">Пароль тут</span>
+                                        <span class="wifi-hint"><img src="img/laygushka.png" alt="" width="208px"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="wifi-note">Наведите на рамку</p>
+                    </span>
+                </div>
+
+
+            </div>
+        </section>
+        
     </main>
+    <footer>
+        <div class="footer-top">
+            <div class="footer-abaut">
+                <img src="img/logop.svg" alt="logo" width="32" height="32">
+                <div>
+                    <h2>Краткая справка</h2>
+                    <p>Данный сайт является учебным проектом</p>
+                </div>
+            </div>
+
+            <div>
+                <h2>Контакты</h2>
+                <ul>
+                    <li><a href="https://github.com/toqnet/landing-page-practice.git">GitHub</a></li>
+                    <li><a href="#contacts">Email</a></li>
+                    <li><a href="#contacts">Phone</a></li>
+                </ul>
+            </div>
+
+            <nav>
+                <h2>Навигация</h2>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#promo">Акции</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="footer-copy">© Проект «Сайт-визитка для онлайн кофейни».</p>
+    </footer>
     <script src="js/script.js"></script>
 </body>
 </html>
